@@ -1,0 +1,2 @@
+export interface CorteDeCaja { id: string; restaurantId: string; closedBy: string; date: string; shift: string|null; totalOrders: number; expectedRevenue: number; cashTotal: number; cardTotal: number; actualCash: number; tips: number; discrepancy: number; notes: string|null; closedByUser?: { id: string; fullName: string; email: string }; createdAt: string; updatedAt: string|null }
+export interface CortePreview { date: string; shift: string|null; totalOrders: number; expectedRevenue: number; cashTotal: number; cardTotal: number; ordersByStatus: Record<string, number> }

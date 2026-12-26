@@ -1,0 +1,7 @@
+export interface MenuLayout { backgroundColor: string; textColor: string; accentColor: string; sectionSpacing: number; padding: number }
+export interface SectionLayout { backgroundColor: string; textColor: string; iconEmoji: string|null; collapsed: boolean; height: number }
+export interface ItemLayout { showImage: boolean; imagePosition: 'left'|'top'|'none'; highlightColor: string|null; size: 'small'|'medium'|'large' }
+export type ItemTag = 'vegetarian'|'vegan'|'gluten-free'|'dairy-free'|'contains-nuts'|'spicy'|'halal'|'kosher'
+export interface MenuItem { id: string; sectionId: string; name: string; description: string|null; price: number; imageUrl: string|null; position: number; isAvailable: boolean; tags: ItemTag[]; layout: ItemLayout; createdAt: string; updatedAt: string|null }
+export interface MenuSection { id: string; menuId: string; name: string; description: string|null; position: number; isVisible: boolean; layout: SectionLayout; items?: MenuItem[]; createdAt: string; updatedAt: string|null }
+export interface Menu { id: string; restaurantId: string; name: string; description: string|null; isActive: boolean; layout: MenuLayout; sections?: MenuSection[]; sectionCount?: number; itemCount?: number; viewCount?: number; createdAt: string; updatedAt: string|null }

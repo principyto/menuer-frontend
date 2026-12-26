@@ -1,0 +1,4 @@
+export interface BusinessHours { day: 'monday'|'tuesday'|'wednesday'|'thursday'|'friday'|'saturday'|'sunday'; open: string; close: string }
+export interface BusinessHour { day: 'monday'|'tuesday'|'wednesday'|'thursday'|'friday'|'saturday'|'sunday'; isOpen: boolean; openTime: string; closeTime: string }
+export interface Restaurant { id: string; userId: string; name: string; slug: string; description: string|null; phone: string|null; email: string|null; website: string|null; address: string|null; timezone: string; logoUrl: string|null; businessHours: BusinessHours[]|null; createdAt: string; updatedAt: string|null }
+export interface SlugCheck { available: boolean; slug: string }

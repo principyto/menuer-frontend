@@ -1,0 +1,3 @@
+export type SessionStatus = 'active'|'closed'
+export interface TableSession { id: string; tableId: string; token: string; customerName: string|null; status: SessionStatus; expiresAt: string; createdAt: string; updatedAt: string|null }
+export interface Table { id: string; restaurantId: string; tableNumber: string; capacity: number; isActive: boolean; sessions?: TableSession[]; createdAt: string; updatedAt: string|null }

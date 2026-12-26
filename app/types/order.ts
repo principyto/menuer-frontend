@@ -1,0 +1,4 @@
+export type OrderStatus = 'pending'|'confirmed'|'preparing'|'ready'|'completed'|'cancelled'
+export type OrderItemStatus = 'pending'|'preparing'|'ready'
+export interface OrderItem { id: string; orderId: string; menuItemId: string; menuItemName: string; menuItemPrice: number; quantity: number; subtotal: number; status: OrderItemStatus; specialInstructions: string|null; createdAt: string; updatedAt: string|null }
+export interface Order { id: string; tableSessionId: string; status: OrderStatus; totalAmount: number; confirmedBy: string|null; notes: string|null; items: OrderItem[]; tableSession?: { id: string; token: string; customerName: string|null; table: { id: string; tableNumber: string } }; createdAt: string; updatedAt: string|null }
