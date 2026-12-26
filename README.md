@@ -12,7 +12,9 @@ Built by Daniel Cerda Cortes ([principyto](https://github.com/principyto)) toget
 
 ## Not finished in this version
 
-The kitchen and bar pages are placeholders, and the live-update hooks aren't connected to a screen yet.
+These pages are placeholders: kitchen, bar, products, reports, settings, support, QR codes and changelog. The live-update hooks aren't connected to a screen yet.
+
+The menus, menu editor, sections, orders, tables, cash close-out, dashboard, login and register pages are built.
 
 ## Built with
 
